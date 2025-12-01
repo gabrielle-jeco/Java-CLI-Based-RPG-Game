@@ -1,4 +1,8 @@
 # Dungeon of the Ancients (DOTW)
+<<<<<<< HEAD
+=======
+RPG konsol berbasis  teks sederhana yang ditulis dalam Java. Jelajahi, lawan monster, dan tingkatkan pahlawan Anda dengan item-item kuat.
+>>>>>>> bc03fbfc19e4a99a8e11bf4e4de3f23cda2aaeb6
 
 Selamat datang di **Dungeon of the Ancients (DOTW)**, sebuah game Role-Playing Game (RPG) berbasis konsol yang dibuat dengan Java. Game ini adalah proyek RPG sederhana di mana Anda dapat menjelajahi dunia, melawan monster, dan membeli item untuk memperkuat karakter Anda.
 
@@ -44,3 +48,7 @@ Proyek ini diorganisir ke dalam beberapa paket utama di dalam direktori `src`:
 *   `item`: Berisi kelas-kelas untuk berbagai jenis item (`Offensive`, `Defensive`, `Spell`).
 *   `collections`: Kelas *factory* untuk memuat data dari file teks (item, monster, pemain).
 *   `interfaces`: Mendefinisikan perilaku umum seperti `Attack` dan `TakeDamage`.
+<<<<<<< HEAD
+=======
+
+>>>>>>> bc03fbfc19e4a99a8e11bf4e4de3f23cda2aaeb6
